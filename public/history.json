@@ -490314,14 +490314,14 @@
       "link": "https://www.alensa.pl/acuvue-oasys-multifocal-6-soczewek"
     },
     {
-      "nazwa": "TOTAL30 for Astigmatism (3 soczewki)",
-      "cena": 99.89,
-      "link": "https://www.alensa.pl/total30-for-astigmatism-3-soczewki"
-    },
-    {
       "nazwa": "MyDay daily disposable toric (30 soczewek)",
       "cena": 119.89,
       "link": "https://www.alensa.pl/myday-daily-disposable-toric-30-soczewek"
+    },
+    {
+      "nazwa": "TOTAL30 for Astigmatism (3 soczewki)",
+      "cena": 99.89,
+      "link": "https://www.alensa.pl/total30-for-astigmatism-3-soczewki"
     },
     {
       "nazwa": "Biofinity XR Toric (3 soczewki)",
@@ -490369,14 +490369,14 @@
       "link": "https://www.alensa.pl/dailies-aquacomfort-plus-toric-30-soczewek"
     },
     {
-      "nazwa": "Dailies AquaComfort Plus (90 soczewek)",
-      "cena": 173.89,
-      "link": "https://www.alensa.pl/dailies-aquacomfort-plus-90-soczewek"
-    },
-    {
       "nazwa": "Acuvue Oasys Max 1-Day for Astigmatism (30 soczewek)",
       "cena": 149.89,
       "link": "https://www.alensa.pl/acuvue-oasys-max-1-day-for-astigmatism-30-soczewek"
+    },
+    {
+      "nazwa": "Dailies AquaComfort Plus (90 soczewek)",
+      "cena": 173.89,
+      "link": "https://www.alensa.pl/dailies-aquacomfort-plus-90-soczewek"
     },
     {
       "nazwa": "Air Optix plus HydraGlyde Multifocal (3 soczewki)",
@@ -490464,14 +490464,14 @@
       "link": "https://www.alensa.pl/clariti-1-day-30-soczewek"
     },
     {
-      "nazwa": "Proclear 1 Day (30 soczewek)",
-      "cena": 59.89,
-      "link": "https://www.alensa.pl/proclear-1-day-30-soczewek"
-    },
-    {
       "nazwa": "Clariti 1 day toric (30 soczewek)",
       "cena": 94.59,
       "link": "https://www.alensa.pl/clariti-1-day-toric-30-soczewek"
+    },
+    {
+      "nazwa": "Proclear 1 Day (30 soczewek)",
+      "cena": 59.89,
+      "link": "https://www.alensa.pl/proclear-1-day-30-soczewek"
     },
     {
       "nazwa": "TopVue Daily for Astigmatism (5 soczewek)",
@@ -490509,21 +490509,6 @@
       "link": "https://www.alensa.pl/dailies-aquacomfort-plus-180-soczewek"
     },
     {
-      "nazwa": "Air Optix Night & Day Aqua (3 soczewki)",
-      "cena": 105.89,
-      "link": "https://www.alensa.pl/air-optix-night-day-aqua-3-soczewki"
-    },
-    {
-      "nazwa": "Bausch + Lomb ULTRA for Astigmatism (3 soczewki)",
-      "cena": 95.59,
-      "link": "https://www.alensa.pl/bausch-lomb-ultra-for-astigmatism-3-soczewki"
-    },
-    {
-      "nazwa": "Dailies AquaComfort Plus Multifocal (30 soczewek)",
-      "cena": 112.87,
-      "link": "https://www.alensa.pl/dailies-aquacomfort-plus-multifocal-30-soczewek"
-    },
-    {
       "nazwa": "TOTAL30 (6 soczewek)",
       "cena": 129.89,
       "link": "https://www.alensa.pl/total30-6-soczewek"
@@ -490534,9 +490519,24 @@
       "link": "https://www.alensa.pl/air-optix-plus-hydraglyde-multifocal-6-soczewek"
     },
     {
+      "nazwa": "Air Optix Night & Day Aqua (3 soczewki)",
+      "cena": 105.89,
+      "link": "https://www.alensa.pl/air-optix-night-day-aqua-3-soczewki"
+    },
+    {
+      "nazwa": "Bausch + Lomb ULTRA for Astigmatism (3 soczewki)",
+      "cena": 95.59,
+      "link": "https://www.alensa.pl/bausch-lomb-ultra-for-astigmatism-3-soczewki"
+    },
+    {
       "nazwa": "Zeiss Contact Day 1 Spheric (32 soczewki)",
       "cena": 79.89,
       "link": "https://www.alensa.pl/zeiss-contact-day-1-spheric-32-soczewki"
+    },
+    {
+      "nazwa": "Dailies AquaComfort Plus Multifocal (30 soczewek)",
+      "cena": 112.87,
+      "link": "https://www.alensa.pl/dailies-aquacomfort-plus-multifocal-30-soczewek"
     },
     {
       "nazwa": "Bausch + Lomb ULTRA One Day (30 soczewek)",
@@ -490569,14 +490569,14 @@
       "link": "https://www.alensa.pl/acuvue-oasys-1-day-with-hydraluxe-for-astigmatism-90-soczewek"
     },
     {
-      "nazwa": "Precision1 for Astigmatism (90 soczewek)",
-      "cena": 279.79,
-      "link": "https://www.alensa.pl/precision1-for-astigmatism-90-soczewek"
-    },
-    {
       "nazwa": "Biomedics 1 Day Extra (90 soczewek)",
       "cena": 139.99,
       "link": "https://www.alensa.pl/biomedics-1-day-extra-90-soczewek"
+    },
+    {
+      "nazwa": "Precision1 for Astigmatism (90 soczewek)",
+      "cena": 279.79,
+      "link": "https://www.alensa.pl/precision1-for-astigmatism-90-soczewek"
     },
     {
       "nazwa": "Bausch + Lomb ULTRA (3 soczewki)",
@@ -490589,24 +490589,19 @@
       "link": "https://www.alensa.pl/topvue-elite-30-soczewek"
     },
     {
-      "nazwa": "Biofinity XR (3 soczewki)",
-      "cena": 68.79,
-      "link": "https://www.alensa.pl/biofinity-xr-3-soczewki"
-    },
-    {
       "nazwa": "Gelone 1-day for Astigmatism (90 soczewek)",
       "cena": 274.49,
       "link": "https://www.alensa.pl/gelone-1-day-for-astigmatism-90-soczewek"
     },
     {
+      "nazwa": "Biofinity XR (3 soczewki)",
+      "cena": 68.79,
+      "link": "https://www.alensa.pl/biofinity-xr-3-soczewki"
+    },
+    {
       "nazwa": "TopVue Premium for Astigmatism (3 soczewki)",
       "cena": 47.99,
       "link": "https://www.alensa.pl/topvue-premium-for-astigmatism-3-soczewki"
-    },
-    {
-      "nazwa": "SofLens 38 (6 soczewek)",
-      "cena": 74.89,
-      "link": "https://www.alensa.pl/soflens-38-6-soczewek"
     },
     {
       "nazwa": "MyDay daily disposable (90 soczewek)",
@@ -490617,6 +490612,11 @@
       "nazwa": "Avaira Vitality Toric (3 soczewki)",
       "cena": 61.99,
       "link": "https://www.alensa.pl/avaira-vitality-toric-3-soczewki"
+    },
+    {
+      "nazwa": "SofLens 38 (6 soczewek)",
+      "cena": 74.89,
+      "link": "https://www.alensa.pl/soflens-38-6-soczewek"
     },
     {
       "nazwa": "TopVue Daily Multifocal (5 soczewek)",
@@ -490649,19 +490649,14 @@
       "link": "https://www.alensa.pl/bausch-lomb-ultra-for-presbyopia-3-soczewki"
     },
     {
-      "nazwa": "Bausch + Lomb ULTRA for Astigmatism (6 soczewek)",
-      "cena": 163.89,
-      "link": "https://www.alensa.pl/bausch-lomb-ultra-for-astigmatism-6-soczewek"
-    },
-    {
       "nazwa": "Biofinity Toric Multifocal (3 soczewki)",
       "cena": 249.89,
       "link": "https://www.alensa.pl/biofinity-toric-multifocal-3-soczewki"
     },
     {
-      "nazwa": "Proclear 1 Day (90 soczewek)",
+      "nazwa": "Bausch + Lomb ULTRA for Astigmatism (6 soczewek)",
       "cena": 163.89,
-      "link": "https://www.alensa.pl/proclear-1-day-90-soczewek"
+      "link": "https://www.alensa.pl/bausch-lomb-ultra-for-astigmatism-6-soczewek"
     },
     {
       "nazwa": "Biofinity Energys (3 soczewki)",
@@ -490669,14 +490664,9 @@
       "link": "https://www.alensa.pl/biofinity-energys-3-soczewki"
     },
     {
-      "nazwa": "SofLens Toric (6 soczewek)",
-      "cena": 126.89,
-      "link": "https://www.alensa.pl/soflens-toric-6-soczewek"
-    },
-    {
-      "nazwa": "Bausch + Lomb ULTRA One Day (90 soczewek)",
-      "cena": 269.89,
-      "link": "https://www.alensa.pl/bausch-lomb-ultra-one-day-90-soczewek"
+      "nazwa": "Proclear 1 Day (90 soczewek)",
+      "cena": 163.89,
+      "link": "https://www.alensa.pl/proclear-1-day-90-soczewek"
     },
     {
       "nazwa": "Biotrue ONEday for Presbyopia (30 soczewek)",
@@ -490684,14 +490674,24 @@
       "link": "https://www.alensa.pl/biotrue-oneday-for-presbyopia-30-soczewek"
     },
     {
+      "nazwa": "Bausch + Lomb ULTRA One Day (90 soczewek)",
+      "cena": 269.89,
+      "link": "https://www.alensa.pl/bausch-lomb-ultra-one-day-90-soczewek"
+    },
+    {
+      "nazwa": "SofLens Toric (6 soczewek)",
+      "cena": 126.89,
+      "link": "https://www.alensa.pl/soflens-toric-6-soczewek"
+    },
+    {
       "nazwa": "TopVue One+ (5 soczewek)",
       "cena": 17.59,
       "link": "https://www.alensa.pl/topvue-one-5-soczewek"
     },
     {
-      "nazwa": "Acuvue Oasys Max 1-Day Multifocal (90 soczewek)",
-      "cena": 379.89,
-      "link": "https://www.alensa.pl/acuvue-oasys-max-1-day-multifocal-90-soczewek"
+      "nazwa": "Biomedics 55 Evolution (6 soczewek)",
+      "cena": 52.59,
+      "link": "https://www.alensa.pl/biomedics-55-evolution-6-soczewek"
     },
     {
       "nazwa": "TopVue Daily Multifocal (30 soczewek)",
@@ -490704,9 +490704,9 @@
       "link": "https://www.alensa.pl/proclear-compatibles-sphere-6-soczewek"
     },
     {
-      "nazwa": "Biomedics 55 Evolution (6 soczewek)",
-      "cena": 52.59,
-      "link": "https://www.alensa.pl/biomedics-55-evolution-6-soczewek"
+      "nazwa": "Acuvue Oasys Max 1-Day Multifocal (90 soczewek)",
+      "cena": 379.89,
+      "link": "https://www.alensa.pl/acuvue-oasys-max-1-day-multifocal-90-soczewek"
     },
     {
       "nazwa": "TopVue Monthly Plus (1 soczewka)",
@@ -490749,9 +490749,9 @@
       "link": "https://www.alensa.pl/precision7-12-soczewek"
     },
     {
-      "nazwa": "Purevision 2 for Presbyopia (6 soczewek)",
-      "cena": 179.89,
-      "link": "https://www.alensa.pl/purevision-2-for-presbyopia-6-soczewek"
+      "nazwa": "PureVision 2 for Presbyopia (3 soczewki)",
+      "cena": 99.89,
+      "link": "https://www.alensa.pl/purevision-2-for-presbyopia-3-soczewki"
     },
     {
       "nazwa": "1 Day Acuvue Moist (180 soczewek)",
@@ -490759,9 +490759,9 @@
       "link": "https://www.alensa.pl/1-day-acuvue-moist-180-soczewek"
     },
     {
-      "nazwa": "PureVision 2 for Presbyopia (3 soczewki)",
-      "cena": 99.89,
-      "link": "https://www.alensa.pl/purevision-2-for-presbyopia-3-soczewki"
+      "nazwa": "Purevision 2 for Presbyopia (6 soczewek)",
+      "cena": 179.89,
+      "link": "https://www.alensa.pl/purevision-2-for-presbyopia-6-soczewek"
     },
     {
       "nazwa": "TOTAL30 for Astigmatism (6 soczewek)",
@@ -490794,11 +490794,6 @@
       "link": "https://www.alensa.pl/miru-1-month-6-soczewek"
     },
     {
-      "nazwa": "TopVue Air Multifocal (6 soczewek)",
-      "cena": 119.99,
-      "link": "https://www.alensa.pl/topvue-air-multifocal-6-soczewek"
-    },
-    {
       "nazwa": "Acuvue Vita (6 soczewek)",
       "cena": 153.79,
       "link": "https://www.alensa.pl/acuvue-vita-6-soczewek"
@@ -490809,14 +490804,19 @@
       "link": "https://www.alensa.pl/bausch-lomb-ultra-one-day-multifocal-30-soczewek"
     },
     {
+      "nazwa": "TopVue Air Multifocal (6 soczewek)",
+      "cena": 119.99,
+      "link": "https://www.alensa.pl/topvue-air-multifocal-6-soczewek"
+    },
+    {
+      "nazwa": "PureVision Multi-Focal (6 soczewek)",
+      "cena": 163.89,
+      "link": "https://www.alensa.pl/purevision-multi-focal-6-soczewek"
+    },
+    {
       "nazwa": "1 Day Acuvue Moist Multifocal (90 soczewek)",
       "cena": 299.89,
       "link": "https://www.alensa.pl/1-day-acuvue-moist-multifocal-90-soczewek"
-    },
-    {
-      "nazwa": "TopVue Air Multifocal (1 soczewka)",
-      "cena": 31.39,
-      "link": "https://www.alensa.pl/topvue-air-multifocal-1-soczewka"
     },
     {
       "nazwa": "Acuvue Oasys (24 soczewek)",
@@ -490824,14 +490824,14 @@
       "link": "https://www.alensa.pl/acuvue-oasys-24-soczewek"
     },
     {
+      "nazwa": "TopVue Air Multifocal (1 soczewka)",
+      "cena": 31.39,
+      "link": "https://www.alensa.pl/topvue-air-multifocal-1-soczewka"
+    },
+    {
       "nazwa": "TopVue Air for Astigmatism (6 soczewek)",
       "cena": 98.79,
       "link": "https://www.alensa.pl/topvue-air-for-astigmatism-6-soczewek"
-    },
-    {
-      "nazwa": "PureVision Multi-Focal (6 soczewek)",
-      "cena": 163.89,
-      "link": "https://www.alensa.pl/purevision-multi-focal-6-soczewek"
     },
     {
       "nazwa": "Proclear 1 Day Multifocal (30 soczewek)",
@@ -490859,24 +490859,24 @@
       "link": "https://www.alensa.pl/topvue-prime-for-astigmatism-3-soczewki"
     },
     {
-      "nazwa": "Biotrue ONEday for Presbyopia (90 soczewek)",
-      "cena": 269.89,
-      "link": "https://www.alensa.pl/biotrue-oneday-for-presbyopia-90-soczewek"
-    },
-    {
-      "nazwa": "TopVue Blue Blocker (30 soczewek)",
-      "cena": 59.89,
-      "link": "https://www.alensa.pl/topvue-blue-blocker-30-soczewek"
-    },
-    {
       "nazwa": "TopVue Daily (10 soczewek)",
       "cena": 20.69,
       "link": "https://www.alensa.pl/topvue-daily-10-soczewek"
     },
     {
+      "nazwa": "Biotrue ONEday for Presbyopia (90 soczewek)",
+      "cena": 269.89,
+      "link": "https://www.alensa.pl/biotrue-oneday-for-presbyopia-90-soczewek"
+    },
+    {
       "nazwa": "TOTAL30 Multifocal (6 soczewek)",
       "cena": 226.79,
       "link": "https://www.alensa.pl/total30-multifocal-6-soczewek"
+    },
+    {
+      "nazwa": "TopVue Blue Blocker (30 soczewek)",
+      "cena": 59.89,
+      "link": "https://www.alensa.pl/topvue-blue-blocker-30-soczewek"
     },
     {
       "nazwa": "Proclear Multifocal (3 soczewki)",
@@ -490899,6 +490899,11 @@
       "link": "https://www.alensa.pl/topvue-blue-blocker-5-soczewek"
     },
     {
+      "nazwa": "Biomedics 1 Day Extra Toric (30 soczewek)",
+      "cena": 97.56,
+      "link": "https://www.alensa.pl/biomedics-1-day-extra-toric-30-soczewek"
+    },
+    {
       "nazwa": "TopVue Elite+ (90 soczewek)",
       "cena": 147.59,
       "link": "https://www.alensa.pl/topvue-elite-90-soczewek"
@@ -490909,9 +490914,9 @@
       "link": "https://www.alensa.pl/carl-zeiss-contact-day-30-compatic-6-soczewek"
     },
     {
-      "nazwa": "Biomedics 1 Day Extra Toric (30 soczewek)",
-      "cena": 97.56,
-      "link": "https://www.alensa.pl/biomedics-1-day-extra-toric-30-soczewek"
+      "nazwa": "TopVue Daily for Astigmatism (90 soczewek)",
+      "cena": 199.79,
+      "link": "https://www.alensa.pl/topvue-daily-for-astigmatism-90-soczewek"
     },
     {
       "nazwa": "Focus Dailies All Day Comfort (30 soczewek)",
@@ -490924,9 +490929,9 @@
       "link": "https://www.alensa.pl/topvue-premium-for-astigmatism-1-soczewka"
     },
     {
-      "nazwa": "TopVue Daily for Astigmatism (90 soczewek)",
-      "cena": 199.79,
-      "link": "https://www.alensa.pl/topvue-daily-for-astigmatism-90-soczewek"
+      "nazwa": "PureVision 2 for Astigmatism (6 soczewek)",
+      "cena": 149.89,
+      "link": "https://www.alensa.pl/purevision-2-for-astigmatism-6-soczewek"
     },
     {
       "nazwa": "Gelone Monthly (1 soczewka)",
@@ -490934,19 +490939,14 @@
       "link": "https://www.alensa.pl/gelone-monthly-1-soczewka"
     },
     {
-      "nazwa": "PureVision 2 for Astigmatism (6 soczewek)",
-      "cena": 149.89,
-      "link": "https://www.alensa.pl/purevision-2-for-astigmatism-6-soczewek"
+      "nazwa": "Bausch + Lomb ULTRA Multifocal for Astigmatism (6 soczewek) (6 soczewek)",
+      "cena": 348.22,
+      "link": "https://www.alensa.pl/bausch-lomb-ultra-multifocal-for-astigmatism-6-soczewek"
     },
     {
       "nazwa": "TopVue One+ (90 soczewek)",
       "cena": 205.79,
       "link": "https://www.alensa.pl/topvue-one-90-soczewek"
-    },
-    {
-      "nazwa": "Bausch + Lomb ULTRA Multifocal for Astigmatism (6 soczewek) (6 soczewek)",
-      "cena": 348.22,
-      "link": "https://www.alensa.pl/bausch-lomb-ultra-multifocal-for-astigmatism-6-soczewek"
     },
     {
       "nazwa": "Avaira Vitality Toric (6 soczewek)",
@@ -490974,6 +490974,11 @@
       "link": "https://www.alensa.pl/topvue-elite-10-soczewek"
     },
     {
+      "nazwa": "Clariti 1 day Multifocal 3 Add (30 soczewek)",
+      "cena": 109.79,
+      "link": "https://www.alensa.pl/clariti-1-day-multifocal-3-add-30-soczewek"
+    },
+    {
       "nazwa": "Gelone 1-day (5 soczewek)",
       "cena": 19.99,
       "link": "https://www.alensa.pl/gelone-1-day-5-soczewek"
@@ -490984,19 +490989,9 @@
       "link": "https://www.alensa.pl/biotrue-oneday-for-astigmatism-90-soczewek"
     },
     {
-      "nazwa": "Clariti 1 day Multifocal 3 Add (30 soczewek)",
-      "cena": 109.79,
-      "link": "https://www.alensa.pl/clariti-1-day-multifocal-3-add-30-soczewek"
-    },
-    {
       "nazwa": "Bausch + Lomb ULTRA (1 soczewka)",
       "cena": 29.99,
       "link": "https://www.alensa.pl/bausch-lomb-ultra-1-soczewka"
-    },
-    {
-      "nazwa": "Proclear Multifocal Toric (3 soczewki)",
-      "cena": 249.62,
-      "link": "https://www.alensa.pl/proclear-multifocal-toric-3-soczewki"
     },
     {
       "nazwa": "TopVue Daily Multifocal (90 soczewek)",
@@ -491009,19 +491004,24 @@
       "link": "https://www.alensa.pl/proclear-toric-xr-3-soczewki"
     },
     {
+      "nazwa": "Proclear Toric (3 soczewki)",
+      "cena": 94.79,
+      "link": "https://www.alensa.pl/proclear-toric-3-soczewki"
+    },
+    {
       "nazwa": "TopVue Blue Blocker (90 soczewek)",
       "cena": 169.89,
       "link": "https://www.alensa.pl/topvue-blue-blocker-90-soczewek"
     },
     {
+      "nazwa": "Proclear Multifocal Toric (3 soczewki)",
+      "cena": 249.62,
+      "link": "https://www.alensa.pl/proclear-multifocal-toric-3-soczewki"
+    },
+    {
       "nazwa": "TopVue Elite+ (180 soczewek)",
       "cena": 279.79,
       "link": "https://www.alensa.pl/topvue-elite-180-soczewek"
-    },
-    {
-      "nazwa": "Proclear Toric (3 soczewki)",
-      "cena": 94.79,
-      "link": "https://www.alensa.pl/proclear-toric-3-soczewki"
     },
     {
       "nazwa": "MyDay daily disposable multifocal (90 soczewek)",
@@ -491044,14 +491044,14 @@
       "link": "https://www.alensa.pl/acuvue-oasys-max-1-day-180-soczewek"
     },
     {
-      "nazwa": "Biofinity Toric Multifocal (6 soczewek)",
-      "cena": 489.99,
-      "link": "https://www.alensa.pl/biofinity-toric-multifocal-6-soczewek"
-    },
-    {
       "nazwa": "TopVue Prime (6 soczewek)",
       "cena": 89.79,
       "link": "https://www.alensa.pl/topvue-prime-6-soczewek"
+    },
+    {
+      "nazwa": "Biofinity Toric Multifocal (6 soczewek)",
+      "cena": 489.99,
+      "link": "https://www.alensa.pl/biofinity-toric-multifocal-6-soczewek"
     },
     {
       "nazwa": "TopVue Prime for Astigmatism (6 soczewek)",
@@ -491089,9 +491089,9 @@
       "link": "https://www.alensa.pl/proclear-multifocal-xr-3-soczewki"
     },
     {
-      "nazwa": "Miru 1month Menicon multifocal (6 soczewek)",
-      "cena": 146.99,
-      "link": "https://www.alensa.pl/miru-1-month-menicon-multifocal-6-soczewek"
+      "nazwa": "TopVue Prime (3 soczewki)",
+      "cena": 52.79,
+      "link": "https://www.alensa.pl/topvue-prime-3-soczewki"
     },
     {
       "nazwa": "TopVue One+ (180 soczewek)",
@@ -491099,9 +491099,9 @@
       "link": "https://www.alensa.pl/topvue-one-180-soczewek"
     },
     {
-      "nazwa": "TopVue Prime (3 soczewki)",
-      "cena": 52.79,
-      "link": "https://www.alensa.pl/topvue-prime-3-soczewki"
+      "nazwa": "Miru 1month Menicon multifocal (6 soczewek)",
+      "cena": 146.99,
+      "link": "https://www.alensa.pl/miru-1-month-menicon-multifocal-6-soczewek"
     },
     {
       "nazwa": "Proclear Multifocal (6 soczewek)",
@@ -491109,14 +491109,14 @@
       "link": "https://www.alensa.pl/proclear-multifocal-6-soczewek"
     },
     {
-      "nazwa": "Bausch + Lomb ULTRA One Day Multifocal (90 soczewek)",
-      "cena": 399.79,
-      "link": "https://www.alensa.pl/bausch-lomb-ultra-one-day-multifocal-90-soczewek"
-    },
-    {
       "nazwa": "Gelone 1-day (180 soczewek)",
       "cena": 436.99,
       "link": "https://www.alensa.pl/gelone-1-day-180-soczewek"
+    },
+    {
+      "nazwa": "Bausch + Lomb ULTRA One Day Multifocal (90 soczewek)",
+      "cena": 399.79,
+      "link": "https://www.alensa.pl/bausch-lomb-ultra-one-day-multifocal-90-soczewek"
     },
     {
       "nazwa": "TopVue Blue Blocker (180 soczewek)",
@@ -491129,14 +491129,14 @@
       "link": "https://www.alensa.pl/miru-1-day-upside-30-soczewek"
     },
     {
-      "nazwa": "TopVue Premium (12 soczewek)",
-      "cena": 119.69,
-      "link": "https://www.alensa.pl/topvue-premium-12-soczewek"
-    },
-    {
       "nazwa": "Gelone 1-day for Astigmatism (180 soczewek)",
       "cena": 529.59,
       "link": "https://www.alensa.pl/gelone-1-day-for-astigmatism-180-soczewek"
+    },
+    {
+      "nazwa": "TopVue Premium (12 soczewek)",
+      "cena": 119.69,
+      "link": "https://www.alensa.pl/topvue-premium-12-soczewek"
     },
     {
       "nazwa": "Proclear Toric (6 soczewek)",
